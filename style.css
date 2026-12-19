@@ -790,3 +790,32 @@ footer p { color: #c9c5b4; font-size: 13px; margin-top: 8px; }
 
     .features div:nth-child(odd) { border-left: none; }
 }
+
+/* =====================================================
+   FIXES: ye poora block style.css ke bilkul END mein paste karo
+===================================================== */
+
+:root { --orange-dark: #a65108; }
+
+/* Orange text ko dark karo taake readable ho (accessibility contrast) */
+.hero-text h1 span,
+.app-content h2 span,
+.menu-card h4,
+.app-price { color: var(--orange-dark); }
+
+/* White text wale orange buttons ko dark karo */
+.contact-btn,
+.contact-content form button,
+.btn:hover,
+.order-btn:hover,
+.app-buttons a:hover { background: var(--orange-dark); }
+
+.nav-btn:hover { background: var(--orange-dark); border-color: var(--orange-dark); }
+.contact-content form button:hover { background: #8a4206; }
+
+/* Hero image ka fade-in hatao: ye LCP ko slow karta tha (opacity 0 se start hota tha) */
+@keyframes slideInRight {
+    from { transform: translateX(60px); }
+    to   { transform: translateX(0); }
+}
+.hero-image { animation-duration: 0.6s; }

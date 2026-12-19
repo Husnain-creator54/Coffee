@@ -3,12 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BEANORA | Premium Coffee</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
+    <title>Beanora | Premium Coffee, Fresh Brews &amp; Cozy Vibes</title>
+    <meta name="description" content="Beanora serves fresh brews, signature lattes and cold brew in a cozy space. View our menu, order your favorite coffee and book a table.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#1f3a28">
+    <link rel="canonical" href="https://YOUR-SITE.vercel.app/">
+
+    <!-- Social sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Beanora | Premium Coffee">
+    <meta property="og:description" content="Fresh brews, cozy vibes and a place to be yourself.">
+    <meta property="og:url" content="https://YOUR-SITE.vercel.app/">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
+
+    <!-- Fonts (non-blocking) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap"></noscript>
+
     <link rel="stylesheet" href="style.css">
+
+    <!-- Hero image preload: ab sahi file (coffee-hero.png) -->
+    <link rel="preload" as="image" href="coffee-hero.png" fetchpriority="high">
 </head>
 
 <body>
@@ -16,8 +34,8 @@
     <!-- HERO SECTION -->
     <section class="hero">
 
-        <nav class="navbar">
-            <h2 class="logo">BEANORA<span>.</span></h2>
+        <nav class="navbar" aria-label="Main navigation">
+            <p class="logo">BEANORA<span>.</span></p>
 
             <ul>
                 <li><a href="#home">Home</a></li>
@@ -71,7 +89,7 @@
             </div>
 
             <div class="hero-image">
-                <img src="coffee-hero.png" alt="Premium latte coffee" >
+                <img src="coffee-hero.png" alt="Freshly made latte with latte art in a ceramic cup" width="800" height="640" fetchpriority="high" decoding="async">
             </div>
 
         </div>
@@ -89,7 +107,7 @@
         <div class="menu-container">
 
             <div class="menu-card">
-                <img src="image/caramel-latte.jpg" alt="Caramel Latte" loading="lazy">
+                <img src="image/caramel-latte.jpg" alt="Caramel latte topped with caramel drizzle" width="600" height="440" loading="lazy" decoding="async">
                 <h3>Caramel Latte</h3>
                 <p>Rich espresso, steamed milk, caramel syrup.</p>
                 <h4>$4.50</h4>
@@ -97,7 +115,7 @@
             </div>
 
             <div class="menu-card">
-                <img src="image/cappuccino.jpg" alt="Cappuccino" loading="lazy">
+                <img src="image/cappuccino.jpg" alt="Cappuccino with silky milk foam" width="600" height="440" loading="lazy" decoding="async">
                 <h3>Cappuccino</h3>
                 <p>Bold espresso with silky milk foam.</p>
                 <h4>$3.90</h4>
@@ -105,7 +123,7 @@
             </div>
 
             <div class="menu-card">
-                <img src="image/cold-brew.jpg" alt="Cold Brew" loading="lazy">
+                <img src="image/cold-brew.jpg" alt="Glass of cold brew coffee served over ice" width="600" height="440" loading="lazy" decoding="async">
                 <h3>Cold Brew</h3>
                 <p>Smooth, bold, and refreshing. Served over ice.</p>
                 <h4>$4.20</h4>
@@ -128,11 +146,11 @@
                 We're here to bring you the finest beans, crafted
                 with care, in a space that feels like home.
             </p>
-            <a href="#contact" class="btn">Learn More →</a>
+            <a href="#contact" class="btn">Visit Us →</a>
         </div>
 
         <div class="story-image">
-            <img src="image/story.jpg"
+            <img src="image/story.jpg" alt="Barista preparing coffee at Beanora" width="800" height="700" loading="lazy" decoding="async">
         </div>
 
     </section>
@@ -188,16 +206,21 @@
             <p>Good food, great coffee, and even better company.</p>
             <a href="mailto:hello@beanora.com" class="contact-btn">✉ Contact Us</a>
 
-            <form action="mailto:hello@beanora.com" method="post" enctype="text/plain">
-                <input type="text" name="name" placeholder="Your Name" required>
-                <input type="email" name="email" placeholder="Your Email" required>
-                <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+            <form action="https://formspree.io/f/mzeggqbb" method="POST">
+
+                <input type="text" name="name" placeholder="Your Name" aria-label="Your name" autocomplete="name" required>
+
+                <input type="email" name="email" placeholder="Your Email" aria-label="Your email" autocomplete="email" required>
+
+                <textarea name="message" placeholder="Your Message" aria-label="Your message" rows="4" required></textarea>
+
                 <button type="submit">Send Message</button>
+
             </form>
         </div>
 
         <div class="contact-image">
-            <img src="image/contact.jpg" alt="Coffee shop interior" loading="lazy">
+            <img src="image/contact.jpg" alt="Cozy coffee shop interior" width="800" height="700" loading="lazy" decoding="async">
         </div>
 
     </section>
@@ -210,5 +233,6 @@
         <p>© 2026 Beanora Coffee. All Rights Reserved.</p>
     </footer>
 
+    <script src="script.js" defer></script>
 </body>
 </html>
