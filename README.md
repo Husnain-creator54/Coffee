@@ -1,6 +1,6 @@
 # Beanora | Coffee Shop Website
 
-A fast, modern and fully responsive website for a coffee shop, built with plain **HTML, CSS and JavaScript** and deployed on **Vercel**.
+A fast, modern and fully responsive website for a coffee shop, built with plain **HTML and CSS** and deployed on **Vercel**.
 
 **Live demo:** [beanora-coffee-kohl.vercel.app](https://beanora-coffee-kohl.vercel.app/)
 
@@ -54,7 +54,6 @@ Lighthouse results (mobile, slow 4G throttling):
 
 - **HTML5**: semantic structure
 - **CSS3**: Flexbox, Grid, custom properties, animations, media queries
-- **JavaScript**: small UI enhancements
 - **Google Fonts**: Playfair Display and Inter, loaded without blocking render
 - **Formspree**: contact form handling
 - **Vercel**: hosting with automatic deploys from GitHub
@@ -64,7 +63,6 @@ Lighthouse results (mobile, slow 4G throttling):
 - Hero image is preloaded and marked `fetchpriority="high"`
 - All other images use `loading="lazy"` with explicit `width` and `height` to avoid layout shift
 - Google Fonts load asynchronously with `font-display: swap`
-- JavaScript is loaded with `defer`
 - SEO basics: title, meta description, canonical URL, Open Graph tags, `robots.txt` and `sitemap.xml`
 
 ## Project structure
@@ -73,7 +71,6 @@ Lighthouse results (mobile, slow 4G throttling):
 .
 ├── index.html
 ├── style.css
-├── script.js
 ├── robots.txt
 ├── sitemap.xml
 ├── image/          # menu, story and contact images
