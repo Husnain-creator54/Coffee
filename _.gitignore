@@ -1,0 +1,18 @@
+# Secrets
+.env
+.env.*
+
+# Local database
+*.db
+*.sqlite
+
+# Dependencies
+node_modules/
+
+# Vercel
+.vercel/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
